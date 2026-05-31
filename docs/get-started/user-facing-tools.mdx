@@ -1,0 +1,77 @@
+---
+title: User-facing tools
+description: "A quick map of the tscircuit tools you will use while creating circuits."
+slug: /user-facing-tools
+---
+
+tscircuit is made of several tools that work together. This page gives you a
+short map of the user-facing pieces and when to use each one.
+
+## Online editor and registry
+
+Use the [tscircuit online editor](https://tscircuit.com/editor) when you want to
+write or experiment with a circuit in the browser. It is the fastest way to try
+examples, inspect generated outputs, and share work with others.
+
+Use the [tscircuit registry](https://tscircuit.com/trending) when you want to
+find reusable components, publish your own parts, or explore circuits created by
+the community.
+
+## CLI
+
+Use the [tscircuit CLI](https://github.com/tscircuit/cli) when you want a local
+development server for a circuit project. The CLI is useful for project setup,
+local iteration, and working with source files in your editor.
+
+## Core
+
+[tscircuit core](https://github.com/tscircuit/core) is the TypeScript and React
+library that turns circuit components into Circuit JSON. Most users interact
+with core indirectly through the online editor or CLI, but it is the foundation
+for creating circuits with code.
+
+## Viewers
+
+The viewer packages render Circuit JSON into visual previews:
+
+- [PCB Viewer](https://github.com/tscircuit/pcb-viewer) shows board layouts.
+- [Schematic Viewer](https://github.com/tscircuit/schematic-viewer) shows circuit
+  schematics.
+- [3D Viewer](https://github.com/tscircuit/3d-viewer) shows 3D PCB previews.
+
+Use these when you need to embed or inspect generated circuit output outside of
+the main editor.
+
+## Runframe
+
+[Runframe](https://github.com/tscircuit/runframe) runs tscircuit code inside a
+web worker and displays PCB, schematic, and 3D previews. It is useful when you
+need an embeddable runtime for examples, playgrounds, or documentation.
+
+## Autorouting
+
+Use [autorouting.com](https://autorouting.com/) and the
+[tscircuit autorouter](https://github.com/tscircuit/tscircuit-autorouter) when
+you want routing help for a PCB. The related
+[autorouting repository](https://github.com/tscircuit/autorouting) contains
+algorithms and benchmark data for developing and comparing autorouters.
+
+## Converters
+
+Converters move circuits and assets between tscircuit and other formats:
+
+- [easyeda-converter](https://github.com/tscircuit/easyeda-converter) converts
+  EasyEDA footprint JSON into Circuit JSON.
+- [kicad-to-circuit-json](https://github.com/tscircuit/kicad-to-circuit-json)
+  converts KiCad projects into Circuit JSON.
+- [circuit-json-to-kicad](https://github.com/tscircuit/circuit-json-to-kicad)
+  exports Circuit JSON to KiCad.
+- [circuit-json-to-gerber](https://github.com/tscircuit/circuit-json-to-gerber)
+  exports fabrication-ready Gerber files.
+- [circuit-json-to-gltf](https://github.com/tscircuit/circuit-json-to-gltf) and
+  [circuit-json-to-step](https://github.com/tscircuit/circuit-json-to-step)
+  export 3D model formats.
+
+Start with the online editor for exploration, use the CLI for local projects,
+and reach for viewers, runframe, autorouting, or converters when your circuit
+needs a more specific workflow.
